@@ -1,6 +1,6 @@
 cask "keyseal" do
-  version "1.1.0"
-  sha256 "9a2fe2148a970367b4054618145d1278084438ca16ab89b2571075b9e2345aa5"
+  version "1.2.0"
+  sha256 "d89cdda3c41ee22b6280604daeacfaab9b5f1bd07e8e1e9fce01972ed32ae177"
 
   url "https://github.com/chauduyphanvu/keyseal/releases/download/v#{version}/Keyseal-#{version}.dmg"
   name "Keyseal"
