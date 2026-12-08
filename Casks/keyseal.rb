@@ -1,6 +1,6 @@
 cask "keyseal" do
-  version "2.1.0"
-  sha256 "ac96f9bb4350b35638e1a2aaf326e9bcac6103cf4c0bb46a41a0b9664f01cd16"
+  version "2.2.0"
+  sha256 "78c489518a5e3ff0e8ef0335975364cae77684b46b79f869fd108471447e46a6"
 
   url "https://github.com/chauduyphanvu/keyseal/releases/download/v#{version}/Keyseal-#{version}.dmg"
   name "Keyseal"
@@ -12,6 +12,7 @@ cask "keyseal" do
   depends_on macos: ">= :tahoe"
 
   app "Keyseal.app"
+  binary "#{appdir}/Keyseal.app/Contents/Helpers/ks"
 
   zap trash: [
     "~/Library/Application Support/Keyseal",
