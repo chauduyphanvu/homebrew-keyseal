@@ -1,6 +1,6 @@
 cask "keyseal" do
-  version "2.2.1"
-  sha256 "db34d1151f757217ef3d71e2acc0781541f700b89b8feebe0a8931ac80d17c49"
+  version "2.2.2"
+  sha256 "9da009c707d680e9b3d709667221e8253d587ffb3862d41c8179c34d638789a5"
 
   url "https://github.com/chauduyphanvu/keyseal/releases/download/v#{version}/Keyseal-#{version}.dmg"
   name "Keyseal"
@@ -9,7 +9,7 @@ cask "keyseal" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: ">= :sequoia"
 
   app "Keyseal.app"
   binary "#{appdir}/Keyseal.app/Contents/Helpers/ks"
